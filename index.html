@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>Är det thaisöndag på gaurn idag?</title><style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+#container {
+  font-size: 60px;
+}
+
+.small {
+  font-size: 20px;
+  opacity: 0.6;
+}
+</style></head><body><div id="container">
+  <div id="answer"></div>
+  <div class="small">Är det thaisöndag på gaurni idag?</div>
+</div><script>
+const today = new Date().getDay(); // 0 = söndag
+const answer = document.getElementById("answer");
+
+if (today === 0) {
+  answer.innerHTML = "JA 🍜";
+  document.body.style.backgroundColor = "#1f7a1f";
+} else {
+  answer.innerHTML = "NEJ 😢";
+  document.body.style.backgroundColor = "#111";
+}
+</script></body>
+</html>
